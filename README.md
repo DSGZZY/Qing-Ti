@@ -4,6 +4,8 @@
 
 🌐 **在线使用：** <https://dsgzzy.github.io/Qing-Ti/>
 
+📱 **Android 1.5 下载：** [QingTi-1.5.apk](https://github.com/DSGZZY/Qing-Ti/releases/download/v1.5/QingTi-1.5.apk) · [全部版本 / GitHub Releases](https://github.com/DSGZZY/Qing-Ti/releases)
+
 打开网页就能导入自己的资料开始练习，不需要注册、不需要联网上传；题库、答题进度和设置只保存在你自己的浏览器里。
 
 ## 能导入什么
